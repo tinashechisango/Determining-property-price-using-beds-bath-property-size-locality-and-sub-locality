@@ -1,0 +1,2 @@
+# Determining-property-price-using-beds-bath-property-size-locality-and-sub-locality
+This study builds a regression model to predict New York real estate prices using size, bedrooms, bathrooms, property type, and location. EDA shows strong correlation with price per square foot and clear price differences by locality. Insights support strategic pricing, market segmentation, and investment decisions
